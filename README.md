@@ -55,3 +55,4 @@
 | [ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | Agent 入门课程，学习工具调用、多步任务、agent workflow |
 | [MiniCode](https://github.com/LiuMengxuan04/MiniCode) | 轻量 terminal coding assistant，学习 TUI、工具循环、coding agent 架构 |
 | [easy-agent](https://github.com/ConardLi/easy-agent) | 复刻 Claude Code 核心机制，适合理解 coding agent 的最小闭环 |
+| [ViralForge](https://github.com/fendouai/ViralForge) | 学习视频分析 CLI / MCP 的工具边界与可编辑 VFML 项目产物；生成后端尚未完整集成。 |
