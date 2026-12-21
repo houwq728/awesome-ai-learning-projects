@@ -55,3 +55,4 @@
 | [ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | Agent 入门课程，学习工具调用、多步任务、agent workflow |
 | [MiniCode](https://github.com/LiuMengxuan04/MiniCode) | 轻量 terminal coding assistant，学习 TUI、工具循环、coding agent 架构 |
 | [easy-agent](https://github.com/ConardLi/easy-agent) | 复刻 Claude Code 核心机制，适合理解 coding agent 的最小闭环 |
+| [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) | 学习表驱动权限、确认卡、来源引用检查和脚本化 Agent 行为评测；mock 评测无需模型密钥。 |
